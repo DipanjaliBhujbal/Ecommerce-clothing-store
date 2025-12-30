@@ -1,0 +1,70 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blazerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#065f46;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="shirtGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f9fafb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f3f4f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ecfdf5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d1fae5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#backgroundGradient)"/>
+  
+  <!-- Business Essentials Collection -->
+  <g transform="translate(200, 150)">
+    <!-- Blazer -->
+    <g transform="translate(-60, -30)">
+      <path d="M -40 -60 L -40 -10 L -25 30 L 25 30 L 40 -10 L 40 -60 Z" 
+            fill="url(#blazerGradient)" stroke="#064e3b" stroke-width="2"/>
+      <!-- Lapels -->
+      <path d="M -40 -60 L -20 -30 L 0 -35 L 20 -30 L 40 -60" 
+            fill="none" stroke="#064e3b" stroke-width="2"/>
+      <!-- Pockets -->
+      <rect x="-30" y="0" width="15" height="12" fill="none" stroke="#064e3b" stroke-width="1"/>
+      <rect x="15" y="0" width="15" height="12" fill="none" stroke="#064e3b" stroke-width="1"/>
+      <!-- Buttons -->
+      <circle cx="0" cy="-20" r="2" fill="#064e3b"/>
+      <circle cx="0" cy="0" r="2" fill="#064e3b"/>
+      <circle cx="0" cy="20" r="2" fill="#064e3b"/>
+    </g>
+    
+    <!-- Dress Shirt -->
+    <g transform="translate(60, -30)">
+      <rect x="-25" y="-60" width="50" height="70" fill="url(#shirtGradient)" stroke="#d1d5db" stroke-width="1"/>
+      <!-- Collar -->
+      <path d="M -25 -60 L -15 -45 L 0 -50 L 15 -45 L 25 -60" 
+            fill="none" stroke="#d1d5db" stroke-width="1"/>
+      <!-- Cuffs -->
+      <rect x="-25" y="5" width="15" height="8" fill="url(#shirtGradient)" stroke="#d1d5db" stroke-width="1"/>
+      <rect x="10" y="5" width="15" height="8" fill="url(#shirtGradient)" stroke="#d1d5db" stroke-width="1"/>
+      <!-- Buttons -->
+      <circle cx="0" cy="-40" r="1.5" fill="#9ca3af"/>
+      <circle cx="0" cy="-20" r="1.5" fill="#9ca3af"/>
+      <circle cx="0" cy="0" r="1.5" fill="#9ca3af"/>
+    </g>
+    
+    <!-- Briefcase -->
+    <g transform="translate(0, 40)">
+      <rect x="-35" y="-15" width="70" height="40" rx="3" fill="#7c2d12" stroke="#451a03" stroke-width="2"/>
+      <rect x="-35" y="-15" width="70" height="8" fill="#92400e" stroke="#451a03" stroke-width="1"/>
+      <!-- Handle -->
+      <path d="M -15 -15 Q -15 -25 0 -25 Q 15 -25 15 -15" 
+            fill="none" stroke="#451a03" stroke-width="3"/>
+      <!-- Lock -->
+      <rect x="-5" y="5" width="10" height="8" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+      <circle cx="0" cy="9" r="2" fill="#92400e"/>
+      <!-- Briefcase details -->
+      <line x1="-35" y1="0" x2="35" y2="0" stroke="#451a03" stroke-width="1"/>
+    </g>
+  </g>
+  
+  <!-- Shadow -->
+  <ellipse cx="200" cy="280" rx="100" ry="15" fill="#000000" opacity="0.2"/>
+</svg>

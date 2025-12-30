@@ -1,0 +1,52 @@
+.revenue-chart {
+  width: 100%;
+  height: 100%;
+}
+
+.custom-tooltip {
+  background: white;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 0.875rem;
+}
+
+.tooltip-label {
+  margin: 0 0 4px 0;
+  font-weight: 600;
+  color: #374151;
+}
+
+.tooltip-value {
+  margin: 0 0 4px 0;
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.tooltip-orders {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.75rem;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .custom-tooltip {
+    background: #1f2937;
+    border-color: #374151;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  }
+  
+  .tooltip-label {
+    color: #f9fafb;
+  }
+  
+  .tooltip-value {
+    color: #60a5fa;
+  }
+  
+  .tooltip-orders {
+    color: #9ca3af;
+  }
+}

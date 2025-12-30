@@ -1,0 +1,585 @@
+.export-reports {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  padding: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.export-header {
+  margin-bottom: 24px;
+}
+
+.export-header h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.export-description {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.export-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.filter-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-section h4 {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.date-range-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.range-button {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.range-button:hover {
+  background: #e5e7eb;
+}
+
+.range-button.active {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.custom-dates {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.date-input {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.date-input label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.date-field {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  background: white;
+}
+
+.date-field:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.format-options {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.format-button {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.format-button:hover {
+  background: #e5e7eb;
+}
+
+.format-button.active {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.options {
+  display: flex;
+  gap: 16px;
+}
+
+.checkbox-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-option input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #3b82f6;
+}
+
+.checkbox-option span {
+  font-size: 0.875rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.advanced-toggle {
+  margin-top: 16px;
+}
+
+.toggle-button {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.toggle-button:hover {
+  background: #e5e7eb;
+}
+
+.toggle-button.active {
+  background: #3b82f6;
+  color: white;
+  border-color: #3b82f6;
+}
+
+.advanced-filters {
+  margin-top: 16px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.advanced-filters h4 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.advanced-filter {
+  display: filter-content;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.advanced-filter label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.filter-input,
+.filter-select {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  background: white;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.export-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.export-button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 160px;
+  justify-content: center;
+}
+
+.export-button:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.export-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.loading-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.export-icon {
+  font-size: 1rem;
+}
+
+.reset-button {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.reset-button:hover {
+  background: #4b5563;
+}
+
+.reset-icon {
+  font-size: 0.875rem;
+}
+
+.export-summary {
+  margin-top: 24px;
+  padding: 16px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.export-summary h4 {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.summary-label {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.summary-value {
+  font-size: 0.875rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .export-reports {
+    padding: 16px;
+    margin: 0 16px;
+  }
+  
+  .date-range-buttons {
+    flex-direction: column;
+  }
+  
+  .custom-dates {
+    flex-direction: column;
+  }
+  
+  .format-options {
+    flex-direction: column;
+  }
+  
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .export-actions {
+    flex-direction: column;
+  }
+  
+  .export-button {
+    width: 100%;
+  }
+  
+  .reset-button {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .export-reports {
+    padding: 12px;
+    margin: 0 8px;
+  }
+  
+  .export-header h3 {
+    font-size: 1.25rem;
+  }
+  
+  .export-description {
+    font-size: 0.8rem;
+  }
+  
+  .filter-section h4 {
+    font-size: 0.875rem;
+  }
+  
+  .range-button,
+  .format-button {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+  }
+  
+  .checkbox-option span {
+    font-size: 0.75rem;
+  }
+  
+  .toggle-button {
+    font-size: 0.75rem;
+    padding: 6px 12px;
+  }
+  
+  .advanced-filters {
+    padding: 12px;
+  }
+  
+  .advanced-filters h4 {
+    font-size: 0.875rem;
+  }
+  
+  .filters-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .export-button {
+    padding: 10px 20px;
+    font-size: 0.875rem;
+  }
+  
+  .reset-button {
+    padding: 10px 16px;
+    font-size: 0.75rem;
+  }
+  
+  .export-summary {
+    padding: 12px;
+  }
+  
+  .export-summary h4 {
+    font-size: 0.875rem;
+  }
+  
+  .summary-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .summary-item {
+    padding: 6px 8px;
+  }
+  
+  .summary-label,
+  .summary-value {
+    font-size: 0.75rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .export-reports {
+    background: #1e293b;
+    border-color: #334155;
+  }
+  
+  .export-header h3 {
+    color: #f1f5f9;
+  }
+  
+  .export-description {
+    color: #9ca3af;
+  }
+  
+  .filter-section h4 {
+    color: #e2e8f0;
+  }
+  
+  .range-button,
+  .format-button,
+  .toggle-button {
+    background: #374151;
+    border-color: #4b5563;
+    color: #f1f5f9;
+  }
+  
+  .range-button:hover,
+  .format-button:hover,
+  .toggle-button:hover {
+    background: #4b5563;
+  }
+  
+  .range-button.active,
+  .format-button.active,
+  .toggle-button.active {
+    background: #3b82f6;
+    border-color: #3b82f6;
+  }
+  
+  .date-field,
+  .filter-input,
+  .filter-select {
+    background: #0f172a;
+    border-color: #475569;
+    color: #f1f5f9;
+  }
+  
+  .date-field:focus,
+  .filter-input:focus,
+  .filter-select:focus {
+    border-color: #3b82f6;
+  }
+  
+  .checkbox-option span {
+    color: #e2e8f0;
+  }
+  
+  .advanced-filters {
+    background: #0f172a;
+    border-color: #334155;
+  }
+  
+  .advanced-filters h4 {
+    color: #e2e8f0;
+  }
+  
+  .advanced-filter label {
+    color: #e2e8f0;
+  }
+  
+  .export-actions {
+    border-color: #334155;
+  }
+  
+  .export-button:disabled {
+    background: #4b5563;
+  }
+  
+  .reset-button {
+    background: #4b5563;
+  }
+  
+  .reset-button:hover {
+    background: #374151;
+  }
+  
+  .export-summary {
+    background: #0f172a;
+    border-color: #334155;
+  }
+  
+  .export-summary h4 {
+    color: #e2e8f0;
+  }
+  
+  .summary-item {
+    background: #1e293b;
+    border-color: #334155;
+  }
+  
+  .summary-label {
+    color: #9ca3af;
+  }
+  
+  .summary-value {
+    color: #f1f5f9;
+  }
+}

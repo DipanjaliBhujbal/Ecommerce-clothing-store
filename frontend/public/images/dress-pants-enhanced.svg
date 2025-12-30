@@ -1,0 +1,53 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pantsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#eff6ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dbeafe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#backgroundGradient)"/>
+  
+  <!-- Dress Pants -->
+  <g transform="translate(200, 150)">
+    <!-- Left Pant Leg -->
+    <path d="M -30 -60 L -25 60 L -10 60 L -5 -60 Z" 
+          fill="url(#pantsGradient)" stroke="#1e293b" stroke-width="2"/>
+    
+    <!-- Right Pant Leg -->
+    <path d="M 5 -60 L 10 60 L 25 60 L 30 -60 Z" 
+          fill="url(#pantsGradient)" stroke="#1e293b" stroke-width="2"/>
+    
+    <!-- Waistband -->
+    <rect x="-30" y="-60" width="60" height="8" fill="url(#pantsGradient)" stroke="#1e293b" stroke-width="2"/>
+    
+    <!-- Belt Loops -->
+    <rect x="-25" y="-65" width="8" height="5" fill="none" stroke="#1e293b" stroke-width="1"/>
+    <rect x="-5" y="-65" width="8" height="5" fill="none" stroke="#1e293b" stroke-width="1"/>
+    <rect x="15" y="-65" width="8" height="5" fill="none" stroke="#1e293b" stroke-width="1"/>
+    
+    <!-- Fly -->
+    <rect x="-5" y="-60" width="10" height="25" fill="url(#pantsGradient)" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="0" cy="-50" r="1.5" fill="#1e293b"/>
+    <circle cx="0" cy="-40" r="1.5" fill="#1e293b"/>
+    <circle cx="0" cy="-30" r="1.5" fill="#1e293b"/>
+    
+    <!-- Pockets -->
+    <path d="M -30 -40 L -20 -30 L -15 -35 L -25 -45 Z" 
+          fill="none" stroke="#1e293b" stroke-width="1"/>
+    <path d="M 30 -40 L 20 -30 L 15 -35 L 25 -45 Z" 
+          fill="none" stroke="#1e293b" stroke-width="1"/>
+    
+    <!-- Creases -->
+    <line x1="-17" y1="-60" x2="-17" y2="60" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+    <line x1="12" y1="-60" x2="12" y2="60" stroke="#1e40af" stroke-width="1" opacity="0.5"/>
+  </g>
+  
+  <!-- Shadow -->
+  <ellipse cx="200" cy="280" rx="60" ry="15" fill="#000000" opacity="0.2"/>
+</svg>

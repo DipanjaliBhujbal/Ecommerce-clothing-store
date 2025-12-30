@@ -1,0 +1,60 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beltGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#92400e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b45309;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#78350f;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="buckleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fde68a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#backgroundGradient)"/>
+  
+  <!-- Leather Belt -->
+  <g transform="translate(200, 150)">
+    <!-- Belt Strap -->
+    <rect x="-150" y="-8" width="300" height="16" fill="url(#beltGradient)" stroke="#451a03" stroke-width="2"/>
+    
+    <!-- Belt Texture Lines -->
+    <line x1="-150" y1="-8" x2="150" y2="-8" stroke="#78350f" stroke-width="0.5"/>
+    <line x1="-150" y1="8" x2="150" y2="8" stroke="#78350f" stroke-width="0.5"/>
+    
+    <!-- Stitching -->
+    <polyline points="-150,-6 -140,-6 -130,-6 -120,-6 -110,-6 -100,-6 -90,-6 -80,-6 -70,-6 -60,-6 -50,-6 -40,-6 -30,-6 -20,-6 -10,-6 0,-6 10,-6 20,-6 30,-6 40,-6 50,-6 60,-6 70,-6 80,-6 90,-6 100,-6 110,-6 120,-6 130,-6 140,-6 150,-6" 
+              stroke="#d97706" stroke-width="0.5" stroke-dasharray="2,1"/>
+    <polyline points="-150,6 -140,6 -130,6 -120,6 -110,6 -100,6 -90,6 -80,6 -70,6 -60,6 -50,6 -40,6 -30,6 -20,6 -10,6 0,6 10,6 20,6 30,6 40,6 50,6 60,6 70,6 80,6 90,6 100,6 110,6 120,6 130,6 140,6 150,6" 
+              stroke="#d97706" stroke-width="0.5" stroke-dasharray="2,1"/>
+    
+    <!-- Buckle -->
+    <rect x="-20" y="-12" width="40" height="24" rx="2" fill="url(#buckleGradient)" stroke="#d97706" stroke-width="2"/>
+    <rect x="-15" y="-10" width="30" height="20" rx="1" fill="#f59e0b"/>
+    
+    <!-- Buckle Pin -->
+    <circle cx="0" cy="0" r="3" fill="url(#buckleGradient)" stroke="#d97706" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1.5" fill="#92400e"/>
+    
+    <!-- Belt Holes -->
+    <circle cx="-60" cy="0" r="2" fill="#451a03"/>
+    <circle cx="-30" cy="0" r="2" fill="#451a03"/>
+    <circle cx="30" cy="0" r="2" fill="#451a03"/>
+    <circle cx="60" cy="0" r="2" fill="#451a03"/>
+    <circle cx="90" cy="0" r="2" fill="#451a03"/>
+    <circle cx="120" cy="0" r="2" fill="#451a03"/>
+    
+    <!-- Belt End -->
+    <rect x="150" y="-6" width="20" height="12" fill="url(#beltGradient)" stroke="#451a03" stroke-width="1"/>
+    <path d="M 150 -6 L 170 -6 L 165 0 L 170 6 L 150 6" 
+          fill="url(#beltGradient)" stroke="#451a03" stroke-width="1"/>
+  </g>
+  
+  <!-- Shadow -->
+  <ellipse cx="200" cy="280" rx="160" ry="15" fill="#000000" opacity="0.2"/>
+</svg>

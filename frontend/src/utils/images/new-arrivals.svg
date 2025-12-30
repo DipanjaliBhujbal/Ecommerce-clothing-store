@@ -1,0 +1,71 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="newGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ecfdf5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d1fae5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#backgroundGradient)"/>
+  
+  <!-- New Arrivals Collection -->
+  <g transform="translate(200, 150)">
+    <!-- Hanger with New Tag -->
+    <g transform="translate(0, -60)">
+      <path d="M -30 -10 Q 0 -20 30 -10" 
+            fill="none" stroke="#6b7280" stroke-width="3"/>
+      <circle cx="0" cy="-15" r="3" fill="#6b7280"/>
+      
+      <!-- NEW Tag -->
+      <rect x="-25" y="-35" width="50" height="20" rx="10" fill="url(#newGradient)" stroke="#047857" stroke-width="2"/>
+      <text x="0" y="-20" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">NEW</text>
+    </g>
+    
+    <!-- Garment on Hanger -->
+    <g transform="translate(0, 0)">
+      <path d="M -40 -40 L -35 40 L 35 40 L 40 -40 Z" 
+            fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
+      
+      <!-- Collar -->
+      <path d="M -40 -40 L -20 -20 L 0 -25 L 20 -20 L 40 -40" 
+            fill="none" stroke="#d1d5db" stroke-width="1"/>
+      
+      <!-- Buttons -->
+      <circle cx="0" cy="-20" r="2" fill="#6b7280"/>
+      <circle cx="0" cy="0" r="2" fill="#6b7280"/>
+      <circle cx="0" cy="20" r="2" fill="#6b7280"/>
+      
+      <!-- Pocket -->
+      <rect x="-30" y="10" width="20" height="15" fill="none" stroke="#d1d5db" stroke-width="1"/>
+    </g>
+    
+    <!-- Sparkle Effects -->
+    <g transform="translate(-60, -40)">
+      <path d="M 0 -8 L 2 -2 L 8 0 L 2 2 L 0 8 L -2 2 L -8 0 L -2 -2 Z" 
+            fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+    </g>
+    
+    <g transform="translate(60, -30)">
+      <path d="M 0 -6 L 1.5 -1.5 L 6 0 L 1.5 1.5 L 0 6 L -1.5 1.5 L -6 0 L -1.5 -1.5 Z" 
+            fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+    </g>
+    
+    <g transform="translate(70, 20)">
+      <path d="M 0 -5 L 1 -1 L 5 0 L 1 1 L 0 5 L -1 1 L -5 0 L -1 -1 Z" 
+            fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+    </g>
+    
+    <g transform="translate(-70, 30)">
+      <path d="M 0 -5 L 1 -1 L 5 0 L 1 1 L 0 5 L -1 1 L -5 0 L -1 -1 Z" 
+            fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+    </g>
+  </g>
+  
+  <!-- Shadow -->
+  <ellipse cx="200" cy="280" rx="80" ry="15" fill="#000000" opacity="0.2"/>
+</svg>

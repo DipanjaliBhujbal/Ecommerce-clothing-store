@@ -1,0 +1,9 @@
+<!-- White Dress Shirt -->
+<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="400" fill="#f8f9fa"/>
+  <rect x="50" y="80" width="200" height="250" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+  <rect x="140" y="120" width="20" height="180" fill="#e9ecef"/>
+  <circle cx="150" cy="60" r="30" fill="#f4d1ae"/>
+  <rect x="130" y="90" width="40" height="20" fill="#007bff" opacity="0.2"/>
+  <text x="150" y="350" text-anchor="middle" fill="#495057" font-family="Arial" font-size="14">White Dress Shirt</text>
+</svg>

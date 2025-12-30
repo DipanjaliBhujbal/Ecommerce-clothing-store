@@ -1,0 +1,361 @@
+.variant-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 20px 0;
+}
+
+.variant-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.variant-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.variant-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.size-options {
+  gap: 8px;
+}
+
+.size-option {
+  min-width: 48px;
+  height: 48px;
+  padding: 8px 16px;
+  border: 2px solid #dee2e6;
+  background: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #495057;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-transform: uppercase;
+}
+
+.size-option:hover:not(.unavailable) {
+  border-color: #667eea;
+  background: #f8f9ff;
+  transform: translateY(-1px);
+}
+
+.size-option.selected {
+  border-color: #667eea;
+  background: #667eea;
+  color: white;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.size-option.unavailable {
+  border-color: #e9ecef;
+  background: #f8f9fa;
+  color: #adb5bd;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.size-option.low-stock {
+  border-color: #ffc107;
+}
+
+.size-option.low-stock:not(.selected) {
+  background: #fff9e6;
+}
+
+.color-options {
+  gap: 12px;
+}
+
+.color-option {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid #dee2e6;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.color-option:hover:not(.unavailable) {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.color-option.selected {
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px white, 0 0 0 4px #667eea;
+  transform: scale(1.1);
+}
+
+.color-option.unavailable {
+  opacity: 0.4;
+  cursor: not-allowed;
+  filter: grayscale(0.8);
+}
+
+.color-option.unavailable::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+  width: 20px;
+  height: 2px;
+  background: #dc3545;
+}
+
+.color-option.low-stock {
+  border-color: #ffc107;
+}
+
+.checkmark {
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.stock-indicator {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+  color: white;
+  background: #ffc107;
+  border: 1px solid white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.stock-indicator.low {
+  background: #ffc107;
+  color: #856404;
+}
+
+.variant-info {
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.stock-status {
+  margin-bottom: 8px;
+}
+
+.in-stock {
+  color: #28a745;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.out-of-stock {
+  color: #dc3545;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.variant-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: #6c757d;
+}
+
+.variant-sku {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.low-stock-warning {
+  color: #ffc107;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .variant-selector {
+    gap: 20px;
+  }
+  
+  .variant-group {
+    gap: 10px;
+  }
+  
+  .variant-label {
+    font-size: 14px;
+  }
+  
+  .size-option {
+    min-width: 44px;
+    height: 44px;
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+  
+  .color-option {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .variant-info {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .variant-selector {
+    gap: 16px;
+  }
+  
+  .size-option {
+    min-width: 40px;
+    height: 40px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  
+  .color-option {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .variant-options {
+    gap: 6px;
+  }
+  
+  .color-options {
+    gap: 8px;
+  }
+}
+
+/* Animation for stock indicators */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.stock-indicator.low {
+  animation: pulse 2s infinite;
+}
+
+/* Focus states for accessibility */
+.size-option:focus,
+.color-option:focus {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* Tooltip styles */
+.size-option[title]:hover::after,
+.color-option[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 1000;
+  margin-bottom: 4px;
+}
+
+.size-option[title]:hover::before,
+.color-option[title]:hover::before {
+  content: '';
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid #333;
+  z-index: 1000;
+}
+
+/* Loading state */
+.variant-selector.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.variant-selector.loading .variant-options {
+  justify-content: center;
+}
+
+.variant-selector.loading .size-option,
+.variant-selector.loading .color-option {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #f0f0f0;
+  border-color: #e0e0e0;
+}
+
+.variant-selector.loading .size-option::after,
+.variant-selector.loading .color-option::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}

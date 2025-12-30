@@ -1,0 +1,9 @@
+<!-- Professional Tie -->
+<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="400" fill="#f8f9fa"/>
+  <polygon points="150,50 120,200 150,250 180,200" fill="#dc3545"/>
+  <rect x="140" y="250" width="20" height="100" fill="#dc3545"/>
+  <rect x="130" y="350" width="40" height="20" fill="#dc3545" rx="5"/>
+  <circle cx="150" cy="40" r="15" fill="#ffc107"/>
+  <text x="150" y="380" text-anchor="middle" fill="#495057" font-family="Arial" font-size="14">Professional Tie</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shoeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#92400e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fde68a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#backgroundGradient)"/>
+  
+  <!-- Formal Shoes -->
+  <g transform="translate(200, 150)">
+    <!-- Left Shoe -->
+    <g transform="translate(-60, 20)">
+      <ellipse cx="0" cy="0" rx="45" ry="20" fill="url(#shoeGradient)" stroke="#451a03" stroke-width="2"/>
+      <path d="M -40 0 Q -45 -10 -30 -15 L 30 -15 Q 45 -10 40 0" 
+            fill="url(#shoeGradient)" stroke="#451a03" stroke-width="2"/>
+      <!-- Laces -->
+      <line x1="-20" y1="-15" x2="-20" y2="0" stroke="#1f2937" stroke-width="2"/>
+      <line x1="0" y1="-15" x2="0" y2="0" stroke="#1f2937" stroke-width="2"/>
+      <line x1="20" y1="-15" x2="20" y2="0" stroke="#1f2937" stroke-width="2"/>
+      <!-- Sole -->
+      <ellipse cx="0" cy="5" rx="45" ry="8" fill="#1f2937" stroke="#111827" stroke-width="1"/>
+    </g>
+    
+    <!-- Right Shoe -->
+    <g transform="translate(60, 20)">
+      <ellipse cx="0" cy="0" rx="45" ry="20" fill="url(#shoeGradient)" stroke="#451a03" stroke-width="2"/>
+      <path d="M -40 0 Q -45 -10 -30 -15 L 30 -15 Q 45 -10 40 0" 
+            fill="url(#shoeGradient)" stroke="#451a03" stroke-width="2"/>
+      <!-- Laces -->
+      <line x1="-20" y1="-15" x2="-20" y2="0" stroke="#1f2937" stroke-width="2"/>
+      <line x1="0" y1="-15" x2="0" y2="0" stroke="#1f2937" stroke-width="2"/>
+      <line x1="20" y1="-15" x2="20" y2="0" stroke="#1f2937" stroke-width="2"/>
+      <!-- Sole -->
+      <ellipse cx="0" cy="5" rx="45" ry="8" fill="#1f2937" stroke="#111827" stroke-width="1"/>
+    </g>
+  </g>
+  
+  <!-- Shadow -->
+  <ellipse cx="200" cy="280" rx="100" ry="15" fill="#000000" opacity="0.2"/>
+</svg>

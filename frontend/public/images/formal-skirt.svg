@@ -1,0 +1,9 @@
+<!-- Women's Skirt -->
+<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="400" fill="#f8f9fa"/>
+  <polygon points="100,100 200,100 180,280 120,280" fill="#6f42c1"/>
+  <rect x="140" y="280" width="20" height="60" fill="#6f42c1"/>
+  <circle cx="150" cy="80" r="15" fill="#e83e8c"/>
+  <rect x="130" y="340" width="40" height="15" fill="#6f42c1" rx="5"/>
+  <text x="150" y="380" text-anchor="middle" fill="#495057" font-family="Arial" font-size="14">Formal Skirt</text>
+</svg>

@@ -1,0 +1,9 @@
+<!-- Leather Belt -->
+<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="400" fill="#8b7355"/>
+  <rect x="50" y="150" width="200" height="40" fill="#654321" rx="20"/>
+  <rect x="80" y="160" width="30" height="20" fill="#ffd700" rx="5"/>
+  <rect x="190" y="160" width="30" height="20" fill="#ffd700" rx="5"/>
+  <circle cx="150" cy="170" r="8" fill="#ffd700"/>
+  <text x="150" y="220" text-anchor="middle" fill="#ffffff" font-family="Arial" font-size="14">Leather Belt</text>
+</svg>
